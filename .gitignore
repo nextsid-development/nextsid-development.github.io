@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.sql
+*.sql.gz
+*.dump
+/storage/
+/tenants/
+/database/
+/node_modules/
+/vendor/

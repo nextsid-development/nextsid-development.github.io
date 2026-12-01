@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Panduan widget portal publik NextSID.">
+    <title>Widget — NextSID</title>
+    <link rel="icon" type="image/png" href="../assets/nextsid-badge.png">
+    <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="../" aria-label="NextSID, beranda"><img src="../assets/nextsid-wordmark.png" alt="NextSID"></a>
+        <nav class="site-nav" aria-label="Navigasi utama">
+            <a href="../wiki/">Pengguna</a><a href="../tema/">Tema</a><a href="../modul/">Modul</a><a href="./" aria-current="page">Widget</a><a href="../api/">API</a><a href="https://github.com/nextsid-development/NextSID">GitHub</a>
+        </nav>
+    </header>
+    <main class="site-main">
+        <header class="page-heading">
+            <p class="eyebrow">Wiki pengembang</p>
+            <h1>Widget portal desa</h1>
+            <p>Widget membantu menata informasi publik yang relevan untuk warga dengan tetap menghormati privasi data.</p>
+        </header>
+        <div class="content-grid">
+            <div>
+                <section class="panel">
+                    <h2>Prinsip penggunaan</h2>
+                    <ul>
+                        <li>Tampilkan hanya data yang memang tersedia dan boleh dibuka ke publik.</li>
+                        <li>Widget sistem yang belum memiliki workflow publik harus tetap nonaktif dan ditandai `Segera`.</li>
+                        <li>Widget khusus menerima teks/gambar yang divalidasi; masukan admin tidak dievaluasi sebagai Blade atau JavaScript.</li>
+                        <li>Hormati pengaturan aktif, urutan, tema, dan identitas tenant.</li>
+                    </ul>
+                </section>
+                <section class="panel">
+                    <h2>Mengusulkan widget baru</h2>
+                    <p>Sertakan tujuan, sumber data, privasi, respons mobile, perilaku saat data kosong, aksesibilitas, dan tes. Hindari menampilkan NIK, nomor KK, atau data personal.</p>
+                </section>
+            </div>
+            <aside>
+                <section class="panel note">
+                    <h2>Status</h2>
+                    <p>Katalog widget dan pilihan data yang didukung masih berkembang. Jangan menjanjikan integrasi eksternal yang belum memiliki kontrak.</p>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer"><p>NextSID · Wiki widget · <a href="../">Kembali ke beranda</a></p></footer>
+</body>
+</html>

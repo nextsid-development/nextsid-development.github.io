@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Dokumentasi pengembangan tema NextSID.">
+    <title>Pengembangan Tema — NextSID</title>
+    <link rel="icon" type="image/png" href="../assets/nextsid-badge.png">
+    <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="../" aria-label="NextSID, beranda"><img src="../assets/nextsid-wordmark.png" alt="NextSID"></a>
+        <nav class="site-nav" aria-label="Navigasi utama">
+            <a href="../wiki/">Pengguna</a><a href="./" aria-current="page">Tema</a><a href="../modul/">Modul</a><a href="../widget/">Widget</a><a href="../api/">API</a><a href="https://github.com/nextsid-development/NextSID">GitHub</a>
+        </nav>
+    </header>
+    <main class="site-main">
+        <header class="page-heading">
+            <p class="eyebrow">Wiki pengembang</p>
+            <h1>Mengembangkan tema</h1>
+            <p>Tema menyesuaikan tampilan portal tanpa mengambil alih data atau aturan bisnis tenant.</p>
+        </header>
+        <div class="content-grid">
+            <div>
+                <section class="panel">
+                    <h2>Struktur dasar</h2>
+                    <ul>
+                        <li>Manifest `theme.json` mendeklarasikan nama, slug, versi, kontrak, dan entry aset.</li>
+                        <li>Tema inti berada di `themes/{slug}`; preferensi tema disimpan terpisah pada database masing-masing tenant.</li>
+                        <li>Kontrak bawaan saat ini: `nextsid-ui/v1`, dengan CSS dan view tepercaya yang dikembangkan bersama source inti.</li>
+                    </ul>
+                </section>
+                <section class="panel">
+                    <h2>Keamanan dan kompatibilitas</h2>
+                    <ul>
+                        <li>Jangan mengeksekusi PHP, Blade, atau JavaScript arbitrer dari ZIP tema.</li>
+                        <li>Paket tema pihak ketiga dibatasi pada aset yang diizinkan dan konfigurasi yang tervalidasi.</li>
+                        <li>Gunakan logo tenant untuk identitas desa; logo aplikasi NextSID hanya fallback saat identitas tenant belum memiliki logo.</li>
+                        <li>Uji tema pada desktop/mobile, mode terang/gelap, PWA, aksesibilitas, dan tenant tanpa logo.</li>
+                    </ul>
+                </section>
+            </div>
+            <aside>
+                <section class="panel note">
+                    <h2>Status</h2>
+                    <p>Kontrak ekstensi tema publik masih berkembang. Periksa source dan README aplikasi sebelum membuat paket; API kompatibilitas penuh belum dijanjikan.</p>
+                </section>
+                <section class="panel">
+                    <h2>Lisensi</h2>
+                    <p>Tetapkan lisensi tema secara eksplisit. Lisensi MIT NextSID tidak otomatis mencakup kode atau gambar pihak ketiga.</p>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer"><p>NextSID · Wiki tema · <a href="../">Kembali ke beranda</a></p></footer>
+</body>
+</html>

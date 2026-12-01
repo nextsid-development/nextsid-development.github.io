@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Panduan instalasi dan penggunaan NextSID bagi operator desa.">
+    <title>Panduan Pengguna — NextSID</title>
+    <link rel="icon" type="image/png" href="../assets/nextsid-badge.png">
+    <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="../" aria-label="NextSID, beranda"><img src="../assets/nextsid-wordmark.png" alt="NextSID"></a>
+        <nav class="site-nav" aria-label="Navigasi utama">
+            <a href="./" aria-current="page">Pengguna</a><a href="../tema/">Tema</a><a href="../modul/">Modul</a><a href="../widget/">Widget</a><a href="../api/">API</a><a href="https://github.com/nextsid-development/NextSID">GitHub</a>
+        </nav>
+    </header>
+    <main class="site-main">
+        <header class="page-heading">
+            <p class="eyebrow">Wiki pengguna</p>
+            <h1>Panduan untuk mencoba NextSID</h1>
+            <p>Informasi awal untuk operator desa dan pengguna. Sesuaikan panduan dengan versi pengembangan yang sedang digunakan.</p>
+        </header>
+        <div class="content-grid">
+            <div>
+                <section class="panel">
+                    <h2>Persiapan instalasi</h2>
+                    <ol>
+                        <li>Gunakan paket NextSID yang lengkap dan dipercaya; source ZIP biasa belum menjadi paket siap unggah.</li>
+                        <li>Buat database kosong untuk tenant dan siapkan akun database dengan akses hanya ke database itu.</li>
+                        <li>Arahkan document root web server ke folder <code>public</code>, lalu buka <code>/install</code>.</li>
+                        <li>Isi identitas desa, database, administrator, dan kunci pengelola sesuai instruksi wizard.</li>
+                    </ol>
+                    <p><a href="https://github.com/nextsid-development/NextSID/blob/main/HowToInstall.md">Panduan Laragon, hosting, dan Tunnel di repository aplikasi →</a></p>
+                </section>
+                <section class="panel">
+                    <h2>Setelah masuk</h2>
+                    <ul>
+                        <li>Lengkapi identitas tenant dan unggah logo desa sendiri.</li>
+                        <li>Buat akun operator dengan izin sesuai tugas.</li>
+                        <li>Periksa status modul sebelum mengaktifkan layanan publik.</li>
+                        <li>Cadangkan database dan berkas tenant secara privat.</li>
+                    </ul>
+                </section>
+                <section class="panel">
+                    <h2>Layanan warga</h2>
+                    <p>Layanan Mandiri dan alur surat bergantung pada konfigurasi desa. Operator perlu memeriksa setiap permohonan; format contoh bukan pengesahan hukum dan harus disesuaikan dengan aturan setempat.</p>
+                </section>
+            </div>
+            <aside>
+                <section class="panel note">
+                    <h2>Belum ada rilis</h2>
+                    <p>Installer tersedia di source, tetapi belum ada paket hosting resmi atau versi stabil. Jangan gunakan data produksi untuk uji coba.</p>
+                </section>
+                <section class="panel">
+                    <h2>Keamanan data</h2>
+                    <p>Jangan unggah NIK, KK, database, `.env`, kredensial, atau berkas tenant ke issue dan repository publik.</p>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer"><p>NextSID · Panduan pengguna · <a href="../">Kembali ke beranda</a></p></footer>
+</body>
+</html>
